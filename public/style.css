@@ -1,0 +1,125 @@
+/* 🌙 Cafe Delight — style.css */
+/* Theme: dark elegance with coffee gradients and teal accents */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+  --coffee-dark: #1b1a17;
+  --coffee-mid: #3e2f1c;
+  --coffee-light: #6b4f34;
+  --coffee-brown: #d47c00;
+  --text-light: #f8f8f8;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--coffee-dark);
+  color: var(--text-light);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, var(--coffee-light), var(--coffee-brown));
+  color: var(--text-light);
+  text-align: center;
+  padding: 2rem 1rem;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
+}
+
+header h1 {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+header p {
+  font-weight: 400;
+  font-size: 1.1rem;
+  color: #e6e6e6;
+}
+
+/* Hero Section */
+section.container {
+  max-width: 900px;
+}
+
+h2 {
+  font-weight: 600;
+}
+
+.text-info {
+  color: #f8f8f8 !important; /* soft teal accent */
+}
+
+/* Menu Section */
+.menu {
+  margin-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.card {
+  background: linear-gradient(145deg, #26231f, #1b1a17);
+  border: 1px solid var(--coffee-light);
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 188, 212, 0.25);
+}
+
+.card h3 {
+  font-weight: 600;
+  color: var(--coffee-brown);
+}
+
+.card p {
+  color: #d4c6b4;
+  font-size: 0.95rem;
+}
+
+.order-btn {
+  background: var(--coffee-brown);
+  color: #0b0b0b;
+  border: none;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.order-btn:hover {
+  background: #f1c05e;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--coffee-light);
+  margin-top: 3rem;
+  background-color: #121110;
+  color: #bfb6a9;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+footer small {
+  letter-spacing: 0.5px;
+}
+
+/* Scrollbar (optional aesthetic) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--coffee-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--coffee-light);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--coffee-mid);
+}
